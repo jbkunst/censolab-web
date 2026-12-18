@@ -1,0 +1,14 @@
+---
+page-layout: full
+body-classes: app-page
+pagetitle: CensoLab (desarrollo)
+title-block-banner: false
+---
+
+<iframe
+  class="app-frame"
+  src="https://jbkunst-censolab-dev.share.connect.posit.cloud/"
+  title="CensoLab (desarrollo)"
+  loading="eager"
+  allow="clipboard-read; clipboard-write"
+></iframe>
